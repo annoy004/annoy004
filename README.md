@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/arnav-singh-75b846271/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://leetcode.com/u/arnav_singh121/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
+  <a href="https://codolio.com/profile/arnav_singh121"><img src="https://img.shields.io/badge/Codolio-FF7A00?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codolio" /></a>
   <img src="https://komarev.com/ghpvc/?username=annoy004&color=7F5AF0&style=for-the-badge&label=Profile+views" alt="Profile views" />
 </p>
 
@@ -83,11 +83,15 @@
 
 ---
 
-## 🧩 LeetCode
+## 🧩 Coding profile
 
 <p align="center">
-  <a href="https://leetcode.com/u/arnav_singh121/"><img src="https://leetcard.jacoblin.cool/arnav_singh121?theme=dark&font=Fira%20Code&ext=heatmap" alt="LeetCode stats" /></a>
+  <a href="https://codolio.com/profile/arnav_singh121"><img src="https://img.shields.io/badge/Codolio-arnav__singh121-FF7A00?style=for-the-badge" alt="Codolio profile" /></a>
+  <img src="https://img.shields.io/badge/Problems_solved-280%2B-2CB67D?style=for-the-badge" alt="280+ problems solved" />
+  <img src="https://img.shields.io/badge/Active_days-160%2B-7F5AF0?style=for-the-badge" alt="160+ active days" />
 </p>
+
+<p align="center">All my coding platforms in one place on <a href="https://codolio.com/profile/arnav_singh121">Codolio</a>.</p>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F5AF0,100:2CB67D&height=100&section=footer" width="100%" alt="" />
